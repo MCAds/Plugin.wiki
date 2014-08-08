@@ -20,7 +20,8 @@ Example:
 <line number="2">Want free stuff</line>
 </scoreboard>`
 This will display as
-![Scoreboard example](http://prntscr.com/4awodu)
+
+![Scoreboard example](http://mcads.net/examples/scoreboard.png)
 
 ## Chat
 Chat ads are simply messages that are automatically sent to the player on an interval defined by the server owner. They are similar to scoreboard ads, but have no limits. Putting {name} in an ad will be replaced with the player's username. {displayname} will be replaced with their nickname or username if none is set. Links are also clickable.
@@ -31,5 +32,6 @@ Example:
 <line>You should buy our stuff</line>
 <line>Because of the awesomeness of our &amp;dAd</line>
 </chat>`
-This will display ad
-![Chat example](http://prntscr.com/4awv9n)
+This will display as: 
+
+![Chat example](http://mcads.net/examples/chat.png)
