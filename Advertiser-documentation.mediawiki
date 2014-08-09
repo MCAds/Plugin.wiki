@@ -1,0 +1,47 @@
+= Creating ads =
+
+To create an ad, simply create an XML file on your server.
+
+
+-----
+
+= Referral links =
+
+Referral links are the easiest way to pay server owners. In order to specify a referral link, simply add the attribute reflink to the root tag. It is recommended to use a server language as servers will send a get request to the XML file with the parameter “paypal” (eg: <code>http://example.com/ad.php?paypal=&quot;email@theirdomain.com&quot;</code>) Although players can get a clickable link by typing <code>/getlink</code> in game, we recommend using a URL shortener such as [https://github.com/Cydrobolt/polr/ Polr] or [https://bitly.com/ Bitly].
+
+
+-----
+
+= Ad types =
+
+MCAds currently can display ads in 4 locations. Ad XML files are different for each. All ads support colors. To add colors to your ad, simply put an [http://ess.khhq.net/mc/ &amp; code] in front of it. To prevent XML from parsing the &amp; code, instead of <code>&amp;&lt;code&gt;</code>, put <code>&amp;amp;&lt;code&gt;</code>.
+
+== Scoreboard ==
+
+Scoreboard ads are displayed in game on the scoreboard/sidebar. These ads have a limit of 15 lines with 16 characters per line. In order to display in a specified order, the advertiser needs to specify a number attribute with each tag. The lines are sorted in descending order based on the numbers. Example:
+
+<code>&lt;scoreboard reflink=&quot;http://www.google.com&quot;&gt; 
+&lt;line number=&quot;3&quot;&gt;&amp;amp;cHello!&lt;/line&gt; 
+&lt;line number=&quot;1&quot;&gt;Buy our stuff&lt;/line&gt; 
+&lt;line number=&quot;2&quot;&gt;Want free stuff&lt;/line&gt; 
+&lt;/scoreboard&gt;</code>
+
+Will display as
+
+[[Image:http://mcads.net/examples/scoreboard.png|frame|none|alt=|caption Scoreboard example]]
+
+== Chat ==
+
+Chat ads are simply messages that are automatically sent to the player on an interval defined by the server owner. They are similar to scoreboard ads, but have no limits. Putting {name} in an ad will be replaced with the player’s username. {displayname} will be replaced with their nickname or username if none is set. Links are also clickable. Example:
+
+<code>&lt;chat reflink=&quot;http://mcads.net&quot;&gt; &lt;line&gt;Hello, &amp;amp;a{displayname}&lt;/line&gt; &lt;line&gt;Look at our awesome ad!!!!!!!&lt;/line&gt; &lt;line&gt;You should buy our stuff&lt;/line&gt; &lt;line&gt;Because of the awesomeness of our &amp;amp;dAd&lt;/line&gt; &lt;/chat&gt;</code>
+
+Will display as:
+
+[[Image:http://mcads.net/examples/chat.png|frame|none|alt=|caption Chat example]]
+
+== Bossbar ==
+
+Bossbar ads are one line and display near the top of the game. They also support replacing {name} with the player’s name, replacing {displayname} with their nickname, and colors/formatting. Bossbar ads are limited to 70 characters, but this includes colors codes eg:(&amp;1 counts as 2 characters). The server owner also can specify text to display before the ad. To be safe, it is best to limit the ad to about 55 characters. Example: <code>&lt;bossbar&gt; &lt;title&gt;Hello, {name}. Buy our stuff at &amp;9http://polr.me/e5. &lt;/bossbar&gt;</code> Will display as:
+
+[[Image:http://mcads.net/examples/bossbar.png|frame|none|alt=|caption Bossbar example]]
