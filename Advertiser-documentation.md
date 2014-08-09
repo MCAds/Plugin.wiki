@@ -45,7 +45,7 @@ Will display as:
 ![Chat example](http://mcads.net/examples/chat.png)
 
 ## Bossbar
-Bossbar ads are one line and display near the top of the game. They also support replacing {name} with the player's name, replacing {displayname} with their nickname, and colors/formatting. Bossbar ads are limited to 70 characters, but this includes colors codes eg:(`\&amp;1` counts as 2 characters). The server owner also can specify text to display before the ad. To be safe, it is best to limit the ad to about 55 characters.
+Bossbar ads are one line and display near the top of the game. They also support replacing {name} with the player's name, replacing {displayname} with their nickname, and colors/formatting. Bossbar ads are limited to 70 characters, but this includes colors codes eg:(`&amp;1` counts as 2 characters). The server owner also can specify text to display before the ad. To be safe, it is best to limit the ad to about 55 characters.
 Example:
 ```
 <bossbar>
