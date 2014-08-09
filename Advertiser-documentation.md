@@ -14,6 +14,7 @@ MCAds currently can display ads in 4 locations. Ad XML files are different for e
 ## Scoreboard
 Scoreboard ads are displayed in game on the scoreboard/sidebar. These ads have a limit of 15 lines with 16 characters per line. In order to display in a specified order, the advertiser needs to specify a number attribute with each tag. The lines are sorted in descending order based on the numbers. 
 Example:
+
 ```<scoreboard reflink="http://www.google.com">
   <line number="3">&amp;cHello!</line>
   <line number="1">Buy our stuff</line>
