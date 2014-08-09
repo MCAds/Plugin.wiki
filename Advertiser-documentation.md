@@ -4,7 +4,7 @@ To create an ad, simply create an XML file on your server.
 ***
 
 # Referral links
-Referral links are the easiest way to pay server owners. In order to specify a referral link, simply add the attribute reflink to the root tag. It is recommended to use a server language as servers will send a get request to the XML file with the parameter "paypal" (eg: `http://example.com/ad.php?paypal="email@theirdomain.com"`)
+Referral links are the easiest way to pay server owners. In order to specify a referral link, simply add the attribute reflink to the root tag. It is recommended to use a server language as servers will send a get request to the XML file with the parameter "paypal" (eg: `http://example.com/ad.php?paypal="email@theirdomain.com"`) Although players can get a clickable link by typing `/getlink` in game, we recommend using a URL shortener such as [Polr](https://github.com/Cydrobolt/polr/) or [Bitly](https://bitly.com/).
 
 ***
 
@@ -19,7 +19,7 @@ Example:
 <line number="1">Buy our stuff</line>
 <line number="2">Want free stuff</line>
 </scoreboard>`
-This will display as
+Will display as
 
 ![Scoreboard example](http://mcads.net/examples/scoreboard.png)
 
@@ -32,6 +32,16 @@ Example:
 <line>You should buy our stuff</line>
 <line>Because of the awesomeness of our &amp;dAd</line>
 </chat>`
-This will display as: 
+Will display as: 
 
 ![Chat example](http://mcads.net/examples/chat.png)
+
+## Bossbar
+Bossbar ads are one line and display near the top of the game. They also support replacing {name} with the player's name, replacing {displayname} with their nickname, and colors/formatting. Bossbar ads are limited to 70 characters, but this includes colors codes eg:(&amp;1 counts as 2 characters). The server owner also can specify text to display before the ad. To be safe, it is best to limit the ad to about 55 characters.
+Example:
+`<bossbar>
+<title>Hello, {name}. Buy our stuff at &9http://polr.me/e5.
+</bossbar>`
+Will display as:
+
+![Bossbar example](http://mcads.net/examples/bossbar.png)
