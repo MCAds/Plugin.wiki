@@ -43,7 +43,7 @@ Will display as:
 ## Bossbar
 Bossbar ads are one line and display near the top of the game. They also support replacing {name} with the player's name, replacing {displayname} with their nickname, and colors/formatting. Bossbar ads are limited to 70 characters, but this includes colors codes eg:(&amp;1 counts as 2 characters). The server owner also can specify text to display before the ad. To be safe, it is best to limit the ad to about 55 characters.
 Example:
-`<bossbar>\n
+`<bossbar>
 <title>Hello, {name}. Buy our stuff at &9http://polr.me/e5.
 </bossbar>`
 Will display as:
