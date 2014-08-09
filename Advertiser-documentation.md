@@ -16,13 +16,9 @@ Scoreboard ads are displayed in game on the scoreboard/sidebar. These ads have a
 Example:
 
 `<scoreboard reflink="http://www.google.com">
-
 <line number="3">&amp;cHello!</line>
-
 <line number="1">Buy our stuff</line>
-
 <line number="2">Want free stuff</line>
-
 </scoreboard>`
 
 Will display as
