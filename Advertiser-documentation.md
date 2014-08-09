@@ -1,5 +1,5 @@
 # Creating ads
-To create an ad, simply create an XML file on your server. 
+To create an ad, simply create an XML file on your server and give the link to server owners. For what to put in that file, follow this guide. 
 
 ***
 
