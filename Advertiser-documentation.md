@@ -53,7 +53,7 @@ Displays:
 ![Bossbar example](http://mcads.net/examples/bossbar.png)
 
 ## Hologram
-Hologram ads float in game in locations specified by the server staff. They support colors/formatting.
+Holographic ads float in game in locations specified by the server staff. They support colors/formatting.
 Example:
 ```
 <hologram>
