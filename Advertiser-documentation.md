@@ -12,7 +12,7 @@ Referral links are the easiest way to pay server owners. In order to specify a r
 MCAds currently can display ads in 4 locations. Ad XML files are different for each. All ads support colors. To add colors to your ad, simply put an [& code](http://ess.khhq.net/mc/) in front of it. To prevent XML from parsing the & code, instead of `&<code>`, put `&amp;<code>`.
 
 ## Scoreboard
-Scoreboard ads are displayed in game on the scoreboard/sidebar. These ads have a limit of 15 lines with 16 characters per line. In order to display in a specified order, the advertiser needs to specify a number attribute with each tag. The lines are sorted in descending order based on the numbers. 
+Scoreboard ads are displayed in game on the scoreboard/sidebar. These ads have a limit of 15 lines with 16 characters per line. Color codes count as characters eg:(`&amp;1` counts as 2 characters). In order to display in a specified order, the advertiser needs to specify a number attribute with each tag. The lines are sorted in descending order based on the numbers. 
 Example:
 ```
 <scoreboard reflink="http://www.google.com">
@@ -41,7 +41,7 @@ Will display as:
 ![Chat example](http://mcads.net/examples/chat.png)
 
 ## Bossbar
-Bossbar ads are one line and display near the top of the game. They also support replacing {name} with the player's name, replacing {displayname} with their nickname, and colors/formatting. Bossbar ads are limited to 70 characters, but this includes colors codes eg:(`&amp;1` counts as 2 characters). The server owner also can specify text to display before the ad. To be safe, it is best to limit the ad to about 55 characters.
+Bossbar ads are one line and display near the top of the game. They also support replacing {name} with the player's name, replacing {displayname} with their nickname, and colors/formatting. Bossbar ads are limited to 70 characters, but this includes colors codes eg:(`&amp;1` counts as 2 characters). The server owner also can specify text to display before the ad, which counts toward characters. To be safe, it is best to limit the ad to about 55 characters.
 Example:
 ```
 <bossbar>
