@@ -8,6 +8,11 @@ Referral links are the easiest way to pay server owners. In order to specify a r
 
 ***
 
+# Becoming featured
+Becoming featured allows your ad to display on all servers that have the option enabled in the config. To become featured for one month, simply send an email to featured@mcads.net. Make sure to include location(eg: scoreboard), pay per click, and a bid amount.
+
+***
+
 # Ad types
 MCAds currently can display ads in 4 locations. Ad XML files are different for each. All ads support colors. To add colors to your ad, simply put an [& code](http://ess.khhq.net/mc/) in front of it. To prevent XML from parsing the & code, instead of `&<code>`, put `&amp;<code>`.
 
@@ -64,4 +69,5 @@ Example:
 </hologram>
 ```
 Displays:
+
 ![Hologram example ad](http://mcads.net/examples/hologram.png)
