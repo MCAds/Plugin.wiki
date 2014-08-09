@@ -14,7 +14,7 @@ Becoming featured allows your ad to display on all servers that have the option 
 ***
 
 # Ad types
-MCAds currently can display ads in 4 locations. Ad XML files are different for each. All ads support colors. To add colors to your ad, simply put an [& code](http://ess.khhq.net/mc/) in front of it. To prevent XML from parsing the & code, for example, put `&amp;1` instead of `&1`
+MCAds currently can display ads in 4 locations. Ad XML files are different for each. All ads support colors. To add colors to your ad, simply put an [& code](http://ess.khhq.net/mc/) in front of it. To prevent XML from parsing the & code, for example, put `&amp;1` instead of `&1`.
 
 ## Scoreboard
 Scoreboard ads are displayed in game on the scoreboard/sidebar. These ads have a limit of 15 lines with 16 characters per line. Color codes count as characters eg:(`&amp;1` counts as 2 characters). In order to display in a specified order, the advertiser needs to specify a number attribute with each tag. The lines are sorted in descending order based on the numbers. 
