@@ -22,6 +22,7 @@ Example:
 </scoreboard>
 ```
 Will display as
+
 ![Scoreboard example](http://mcads.net/examples/scoreboard.png)
 
 ## Chat
@@ -35,7 +36,8 @@ Example:
   <line>Because of the awesomeness of our &amp;dAd</line>
 </chat>
 ```
-Will display as: 
+Will display as:
+ 
 ![Chat example](http://mcads.net/examples/chat.png)
 
 ## Bossbar
@@ -47,4 +49,5 @@ Example:
 </bossbar>
 ```
 Will display as:
+
 ![Bossbar example](http://mcads.net/examples/bossbar.png)
