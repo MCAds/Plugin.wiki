@@ -34,7 +34,7 @@ Example:
 ```
 <chat reflink="http://mcads.net">
   <line>Hello, &amp;a{displayname}</line>
-  <line>Look at our awesome ad!!!!!!!</line>
+  <line>Look at our &amp;6awesome &amp;rad!!!!!!!</line>
   <line>You should buy our stuff</line>
   <line>Because of the awesomeness of our &amp;dAd</line>
 </chat>
