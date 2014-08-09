@@ -21,7 +21,7 @@ Example:
   <line number="2">Want free stuff</line>
 </scoreboard>
 ```
-Will display as
+Displays:
 
 ![Scoreboard example](http://mcads.net/examples/scoreboard.png)
 
@@ -36,18 +36,32 @@ Example:
   <line>Because of the awesomeness of our &amp;dAd</line>
 </chat>
 ```
-Will display as:
+Displays:
  
 ![Chat example](http://mcads.net/examples/chat.png)
 
 ## Bossbar
-Bossbar ads are one line and display near the top of the game. They also support replacing {name} with the player's name, replacing {displayname} with their nickname, and colors/formatting. Bossbar ads are limited to 70 characters, but this includes colors codes eg:(`&amp;1` counts as 2 characters) and player names/displaynames. The server owner can specify text to display before the ad, which counts toward characters too. To be safe, it is best to limit the ad to about 55 characters.
+Bossbar ads are one line and display near the top of the game. They also support replacing {name} with the player's name, replacing {displayname} with their nickname, and colors/formatting. Bossbar ads are limited to 70 characters, but this includes colors codes eg:(`&amp;1` counts as 2 characters) and player names/displaynames. The server owner can specify text to display before the ad, which counts toward characters too. To be safe, it is best to limit the ad to about 50-55 characters.
 Example:
 ```
 <bossbar>
   <title>Hello, {name}. Buy our stuff at &9http://polr.me/e5.</title>
 </bossbar>
 ```
-Will display as:
+Displays:
 
 ![Bossbar example](http://mcads.net/examples/bossbar.png)
+
+## Hologram
+Hologram ads float in game in locations specified by the server staff. They support colors/formatting.
+Example:
+```
+<hologram>
+  <line>Hello!</line>
+  <line>What's &amp;9up</line>
+  <line>&amp;2&amp;lBacon &amp;rtastes good</line>
+  <line>So does &amp;3ham</line>
+</hologram>
+```
+Displays:
+![Hologram example ad](http://mcads.net/examples/hologram.png)
