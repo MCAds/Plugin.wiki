@@ -17,9 +17,9 @@ Example:
 
 ```
 <scoreboard reflink="http://www.google.com">
-<line number="3">&amp;cHello!</line>
-<line number="1">Buy our stuff</line>
-<line number="2">Want free stuff</line>
+  <line number="3">&amp;cHello!</line>
+  <line number="1">Buy our stuff</line>
+  <line number="2">Want free stuff</line>
 </scoreboard>
 ```
 
@@ -31,12 +31,14 @@ Will display as
 Chat ads are simply messages that are automatically sent to the player on an interval defined by the server owner. They are similar to scoreboard ads, but have no limits. Putting {name} in an ad will be replaced with the player's username. {displayname} will be replaced with their nickname or username if none is set. Links are also clickable.
 Example:
 
-`<chat reflink="http://mcads.net">
-<line>Hello, &amp;a{displayname}</line>
-<line>Look at our awesome ad!!!!!!!</line>
-<line>You should buy our stuff</line>
-<line>Because of the awesomeness of our &amp;dAd</line>
-</chat>`
+```
+<chat reflink="http://mcads.net">
+  <line>Hello, &amp;a{displayname}</line>
+  <line>Look at our awesome ad!!!!!!!</line>
+  <line>You should buy our stuff</line>
+  <line>Because of the awesomeness of our &amp;dAd</line>
+</chat>
+```
 
 Will display as: 
 
@@ -45,9 +47,11 @@ Will display as:
 ## Bossbar
 Bossbar ads are one line and display near the top of the game. They also support replacing {name} with the player's name, replacing {displayname} with their nickname, and colors/formatting. Bossbar ads are limited to 70 characters, but this includes colors codes eg:(&amp;1 counts as 2 characters). The server owner also can specify text to display before the ad. To be safe, it is best to limit the ad to about 55 characters.
 Example:
-`<bossbar>
-<title>Hello, {name}. Buy our stuff at &9http://polr.me/e5.
-</bossbar>`
+```
+<bossbar>
+  <title>Hello, {name}. Buy our stuff at &9http://polr.me/e5.</title>
+</bossbar>
+```
 Will display as:
 
 ![Bossbar example](http://mcads.net/examples/bossbar.png)
