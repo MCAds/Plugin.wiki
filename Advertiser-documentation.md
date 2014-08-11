@@ -28,7 +28,7 @@ Example:
 ```
 Displays:
 
-![Scoreboard example](http://mcads.net/examples/scoreboard.png)
+![Scoreboard example](http://mcads.net/examples/scoreboard.png?1)
 
 ## Chat
 Chat ads are simply messages that are automatically sent to the player on an interval defined by the server owner. They are similar to scoreboard ads, but have no limits. Putting {name} in an ad will be replaced with the player's username. {displayname} will be replaced with their nickname or username if none is set. Links are also clickable.
