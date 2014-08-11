@@ -35,7 +35,7 @@ Chat ads are simply messages that are automatically sent to the player on an int
 Example:
 ```
 <chat reflink="http://mcads.net">
-  <image height=8>http://i.imgur.com/JBC9i1E.png</image>
+  <image height="8">http://i.imgur.com/JBC9i1E.png</image>
   <line>Hello, &amp;a{displayname}</line>
   <line>Look at our &amp;6awesome &amp;rad!!!!!!!</line>
   <line>You should buy our stuff</line>
