@@ -31,10 +31,11 @@ Displays:
 ![Scoreboard example](http://mcads.net/examples/scoreboard.1.png)
 
 ## Chat
-Chat ads are simply messages that are automatically sent to the player on an interval defined by the server owner. They are similar to scoreboard ads, but have no limits. Replacing `{name}` with the player's name and `{displayname}` with the player's nickname are supported. Links are clickable.
+Chat ads are simply messages that are automatically sent to the player on an interval defined by the server owner. They are similar to scoreboard ads, but have no limits. Replacing `{name}` with the player's name and `{displayname}` with the player's nickname are supported. Links are clickable. As of the latest update (Beta 1.2.0, images are supported. Simply add the tag <image> at the beginning of the file and put the URL to the image. PNG and GIF are both supported.
 Example:
 ```
 <chat reflink="http://mcads.net">
+  <image height=8>http://i.imgur.com/JBC9i1E.png</image>
   <line>Hello, &amp;a{displayname}</line>
   <line>Look at our &amp;6awesome &amp;rad!!!!!!!</line>
   <line>You should buy our stuff</line>
@@ -43,7 +44,7 @@ Example:
 ```
 Displays:
  
-![Chat example](http://mcads.net/examples/chat.png)
+![Chat example](http://mcads.net/examples/chat_with_image.png)
 
 ## Bossbar
 Bossbar ads are one line and display near the top of the game. They also support replacing {name} with the player's name, replacing {displayname} with their nickname, and colors/formatting. Bossbar ads are limited to 70 characters, but this includes colors codes eg:(`&amp;1` counts as 2 characters) and player names/displaynames. The server owner can specify text to display before the ad, which counts toward characters too. To be safe, it is best to limit the ad to about 50-55 characters.
