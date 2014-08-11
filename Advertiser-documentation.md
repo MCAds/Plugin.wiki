@@ -17,7 +17,7 @@ Becoming featured allows your ad to display on all servers that have the option 
 MCAds currently can display ads in 4 locations. Ad XML files are different for each. All ads support colors. To add colors to your ad, simply put an [& code](http://ess.khhq.net/mc/) in front of it. To prevent XML from parsing the & code, for example, put `&amp;1` instead of `&1`.
 
 ## Scoreboard
-Scoreboard ads are displayed in game on the scoreboard/sidebar. These ads have a limit of 15 lines with 16 characters per line. Color codes count as characters eg:(`&amp;1` counts as 2 characters). In order to display in a specified order, the advertiser needs to specify a number attribute with each tag. The lines are sorted in descending order based on the numbers. 
+Scoreboard ads are displayed in game on the scoreboard/sidebar. These ads have a limit of 15 lines with 16 characters per line. Color codes count as characters eg:(`&amp;1` counts as 2 characters). Putting {name} in an ad will be replaced with the player's username. {displayname} will be replaced with their nickname or username if none is set. In order to display in a specified order, the advertiser needs to specify a number attribute with each tag. The lines are sorted in descending order based on the numbers. 
 Example:
 ```
 <scoreboard reflink="http://www.google.com">
@@ -31,7 +31,7 @@ Displays:
 ![Scoreboard example](http://mcads.net/examples/scoreboard.1.png)
 
 ## Chat
-Chat ads are simply messages that are automatically sent to the player on an interval defined by the server owner. They are similar to scoreboard ads, but have no limits. Putting {name} in an ad will be replaced with the player's username. {displayname} will be replaced with their nickname or username if none is set. Links are also clickable.
+Chat ads are simply messages that are automatically sent to the player on an interval defined by the server owner. They are similar to scoreboard ads, but have no limits. Replacing `{name}` with the player's name and `{displayname}` with the player's nickname are supported. Links are clickable.
 Example:
 ```
 <chat reflink="http://mcads.net">
