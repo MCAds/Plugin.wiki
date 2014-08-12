@@ -51,7 +51,7 @@ Bossbar ads are one line and display near the top of the game. They also support
 Example:
 ```
 <bossbar reflink="http://polr.me/e5">
-  <title>Hello, {name}. Buy our stuff at &9http://polr.me/e5.</title>
+  <line>Hello, {name}. Buy our stuff at &9http://polr.me/e5.</line>
 </bossbar>
 ```
 Displays:
