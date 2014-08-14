@@ -59,16 +59,17 @@ Displays:
 ![Bossbar example](http://mcads.net/examples/bossbar.png)
 
 ## Hologram
-Holographic ads float in game in locations specified by the server staff. They support colors/formatting.
+Holographic ads float in game in locations specified by the server staff. They support colors/formatting, {name} and {displayname}, and also [HoloAPI tags](https://github.com/DSH105/HoloAPI/wiki/Tags-and-Placeholders). Note: there is currently a bug with the item tag that causes it and all lines below it not to display.
 Example:
 ```
 <hologram>
-  <line>Hello!</line>
-  <line>What's &amp;9up</line>
+  <line>Hello! &amp;a{name}</line>
   <line>&amp;2&amp;lBacon &amp;rtastes good</line>
-  <line>So does &amp;3ham</line>
+  <line>Players online &amp;6%playercount%</line>
+  <line>Look at this &amp;4apple</line>
+  <image>http://img2.wikia.nocookie.net/__cb20120312004955/minecraft/images/7/7d/Apple.png</image>
 </hologram>
 ```
 Displays:
 
-![Hologram example ad](http://mcads.net/examples/hologram.png)
+![Hologram example ad](http://mcads.net/examples/hologram_with_image.png)
