@@ -4,7 +4,7 @@ To create an ad, simply create an XML file on your server and give the link to s
 ***
 
 # Referral links
-Referral links are the easiest way to pay server owners. In order to specify a referral link, simply add the attribute `reflink` to the root tag and use a server side language such as PHP or Python to generate a unique link. The plugin sends a get request to the XML file with the parameter "paypal" (eg: `?paypal="email@example.com"`). Although players can get a clickable link by typing `/getlink` in game, It is recommended using a URL shortener with an API such as [Polr](https://github.com/Cydrobolt/polr/) or [Bitly](https://bitly.com/). MCAds also created an API to shorten links. To use it simply use use the url `http://r.mcads.net/api.php?apikey=api&action=shorten&url=REFLINKURL`.
+Referral links are the easiest way to pay server owners. In order to specify a referral link, simply add the attribute `reflink` to the root tag and use a server side language such as PHP or Python to generate a unique link. The plugin sends a get request to the XML file with the parameter "paypal" (eg: `?paypal="email@example.com"`). Although players can get a clickable link by typing `/getlink` in game, It is recommended using a URL shortener with an API such as [Polr](https://github.com/Cydrobolt/polr/) or [Bitly](https://bitly.com/). MCAds also has an API to shorten links. To use it simply use use the url `http://r.mcads.net/api.php?apikey=api&action=shorten&url=REFLINKURL`.
 
 ***
 
