@@ -1,4 +1,4 @@
-# Types
+## Types
 String- a linear sequence of characters, words, or other data
 
 Boolean- true or false
@@ -11,7 +11,7 @@ Long- any number, but supports bigger values than double
 
 ***
 
-# Options(general options for the plugin)
+## Options(general options for the plugin)
 | Option | Explanation | Type |
 | ---|---|---|
 | paypal | Email you want payments sent to | Type
@@ -22,7 +22,7 @@ Long- any number, but supports bigger values than double
 
 ***
 
-# Ad options(options for the individual ads)
+## Ad options(options for the individual ads)
 | Ad option | Explanation  |Type|
 | ---|---| ---|
 | enabled | If ad type is enabled | Boolean |
